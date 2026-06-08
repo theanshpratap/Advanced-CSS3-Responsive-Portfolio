@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Portfolio</title>
+  <meta name="description" content="A fully responsive semantic portfolio using advanced CSS3, CSS Grid, Flexbox, and light/dark theme." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="logo" href="index.html">Ansh</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+        <span class="sr-only">Open navigation menu</span>
+        ☰
+      </button>
+
+      <ul id="primary-menu" class="nav-menu">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero container">
+      <article class="hero-content">
+        <p class="eyebrow">B.Tech CSE • Data Science</p>
+        <h1>Building clean, responsive and modern web experiences.</h1>
+        <p class="hero-text">
+          I create accessible portfolio websites with semantic HTML5, CSS Grid,
+          Flexbox, animations, and mobile-first responsive layouts.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="projects.html">View Projects</a>
+          <a class="btn secondary" href="contact.html">Contact Me</a>
+        </div>
+      </article>
+
+      <aside class="hero-card" aria-label="Profile highlight card">
+        <div class="avatar">AP</div>
+        <h2>Ansh</h2>
+        <p>Front-end Learner</p>
+        <div class="stats">
+          <span><strong>4+</strong> Pages</span>
+          <span><strong>100%</strong> Responsive</span>
+          <span><strong>CSS3</strong> Design</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="features container" aria-labelledby="features-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Key Features</p>
+        <h2 id="features-heading">Advanced CSS3 architecture</h2>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="icon">▦</span>
+          <h3>CSS Grid Layout</h3>
+          <p>Complex two-dimensional layout structure for clean page sections.</p>
+        </article>
+        <article class="feature-card">
+          <span class="icon">↔</span>
+          <h3>Flexbox Components</h3>
+          <p>Flexible navigation, cards, buttons, and aligned component groups.</p>
+        </article>
+        <article class="feature-card">
+          <span class="icon">📱</span>
+          <h3>Mobile First</h3>
+          <p>Responsive media queries for mobile, tablet, and desktop screens.</p>
+        </article>
+        <article class="feature-card">
+          <span class="icon">◐</span>
+          <h3>Theme Variables</h3>
+          <p>Custom CSS variables with a dynamic light and dark mode theme.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta container">
+      <h2>Pixel-perfect and responsive on every device.</h2>
+      <p>This project follows modern UI, accessibility, and performance practices.</p>
+      <a class="btn primary" href="about.html">Explore More</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Ansh. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
